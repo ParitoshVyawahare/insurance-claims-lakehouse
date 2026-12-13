@@ -26,7 +26,7 @@ silver  (Delta, one current row per key)  ──►  ops.quarantine (rejected ro
 **Orchestration:** one Databricks Job, 5 tasks as a DAG (gold and SCD Type 2 run in parallel), with job parameters for catalog and batch.
 
 ## Tech stack
-Databricks (Free Edition, serverless), Delta Lake, Unity Catalog, PySpark, Spark SQL, Databricks Jobs, Git folders.
+Databricks (Free Edition, serverless), Delta Lake, Unity Catalog, PySpark, Spark SQL, Databricks Jobs, Git folder.
 
 ## Data
 Synthetic insurance data from `data_generator/generate_data.py`, with deliberate quality problems: exact duplicates, messy casing and whitespace, missing emails, orphan foreign keys, negative amounts, and invalid date ranges.
